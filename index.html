@@ -1,0 +1,212 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Flexbox Tech Showcase</title>
+
+    <!-- Fonts (matches the “friendly heading + code-ish body” vibe in your screenshots) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Roboto+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <a id="top"></a>
+
+    <header class="hero">
+      <h1>Flexbox Tech Showcase</h1>
+      <div class="hero-line"></div>
+      <p class="hero-subtitle">Flexbox Fundamentals</p>
+    </header>
+
+    <main class="page">
+      <!-- Fundamentals -->
+      <section class="card">
+        <h2 class="soft-title">Main Axis</h2>
+        <p>
+          The primary axis along which flex items are positioned,
+          determined by the <strong>flex-direction</strong> property (row
+          is horizontal, column is vertical).
+        </p>
+
+        <h2 class="soft-title">Cross Axis</h2>
+        <p>Perpendicular to the main axis.</p>
+      </section>
+
+      <!-- flex-direction -->
+      <section class="card" id="flex-direction">
+        <h2 class="soft-title">flex-direction</h2>
+        <p>Defines the main axis direction (row or column).</p>
+
+        <div class="demo-surface">
+          <div class="container direction-demo">
+            <div class="box">1</div>
+            <div class="box">2</div>
+            <div class="box">3</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- flex-grow -->
+      <section class="card" id="flex-grow">
+        <h2 class="soft-title">flex-grow</h2>
+        <p>
+          Specifies how much a flex item should grow relative to the
+          rest.
+        </p>
+
+        <div class="demo-surface">
+          <div class="container grow-demo">
+            <div class="box">1</div>
+            <div class="box">2</div>
+            <div class="box">3</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- flex-shrink -->
+      <section class="card" id="flex-shrink">
+        <h2 class="soft-title">flex-shrink</h2>
+        <p>
+          Specifies how much a flex item should shrink relative to the
+          rest.
+        </p>
+
+        <div class="demo-surface">
+          <div class="container shrink-demo">
+            <div class="box">1</div>
+            <div class="box">2</div>
+            <div class="box">3</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- flex-basis -->
+      <section class="card" id="flex-basis">
+        <h2 class="soft-title">flex-basis</h2>
+        <p>Specifies the initial size of a flex item.</p>
+
+        <div class="demo-surface">
+          <div class="container basis-demo">
+            <div class="box">1</div>
+            <div class="box">2</div>
+            <div class="box">3</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- align-self -->
+      <section class="card" id="align-self">
+        <h2 class="soft-title">align-self</h2>
+        <p>
+          Allows a single flex item to override the container’s
+          cross-axis alignment.
+        </p>
+
+        <div class="demo-surface">
+          <div class="container align-self-demo">
+            <div class="box">1</div>
+            <div class="box special">2</div>
+            <div class="box">3</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- align-items -->
+      <section class="card" id="align-items">
+        <h2 class="soft-title">align-items</h2>
+        <p>
+          Aligns items along the <strong>cross axis</strong> for the
+          whole container.
+        </p>
+
+        <div class="demo-surface">
+          <div class="container items-demo">
+            <div class="box tallish">1</div>
+            <div class="box shortish">2</div>
+            <div class="box tallish">3</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- justify-content -->
+      <section class="card" id="justify-content">
+        <h2 class="soft-title">justify-content</h2>
+        <p>
+          Aligns items along the <strong>main axis</strong> (space
+          distribution).
+        </p>
+
+        <div class="demo-surface">
+          <div class="container justify-demo">
+            <div class="box">1</div>
+            <div class="box">2</div>
+            <div class="box">3</div>
+            <div class="box">4</div>
+            <div class="box">5</div>
+            <div class="box">6</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- flex-wrap -->
+      <section class="card" id="flex-wrap">
+        <h2 class="soft-title">flex-wrap</h2>
+        <p>
+          Controls whether items wrap onto new lines or stay on one line.
+        </p>
+
+        <div class="demo-surface">
+          <div class="container wrap-demo">
+            <div class="box small">1</div>
+            <div class="box small">2</div>
+            <div class="box small">3</div>
+            <div class="box small">4</div>
+            <div class="box small">5</div>
+            <div class="box small">6</div>
+            <div class="box small">7</div>
+            <div class="box small">8</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- gap -->
+      <section class="card" id="gap">
+        <h2 class="soft-title">gap</h2>
+        <p>Creates consistent spacing between flex items.</p>
+
+        <div class="demo-surface">
+          <div class="container gap-demo">
+            <div class="box">1</div>
+            <div class="box">2</div>
+            <div class="box">3</div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p id="foot">
+        © 2025 <strong>Andrew Onjang</strong> | Flexbox Tech Showcase
+      </p>
+    </footer>
+
+    <a id="scroll-button" href="#top" aria-label="Back to top">
+      <span class="arrow" aria-hidden="true">▲</span>
+      <span class="top-text">TOP</span>
+    </a>
+  </body>
+</html>

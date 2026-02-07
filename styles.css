@@ -1,0 +1,281 @@
+/* style.css */
+:root {
+  --lavender: #cbc3e3; /* sampled from your screenshot header */
+  --page-bg: #f8f9fa; /* sampled from the outer page background */
+  --card: #ffffff;
+  --demo-bg: #e9ecef; /* sampled from demo surface */
+  --footer: #343a40; /* matches what your code showed */
+  --box: #cbc3e3; /* the boxes match the lavender tone */
+  --title: #b9a9dd; /* close match to your soft purple headings */
+  --text: #3b3f45;
+  --shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+  --radius: 12px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--page-bg);
+  color: var(--text);
+  font-family:
+    "Roboto Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+  line-height: 1.55;
+}
+
+/* ============== Hero ============== */
+.hero {
+  background: var(--lavender);
+  color: white;
+  text-align: center;
+  padding: 60px 16px 40px;
+}
+
+.hero h1 {
+  margin: 0;
+  font-family:
+    "Poppins",
+    system-ui,
+    -apple-system,
+    Segoe UI,
+    Roboto,
+    Arial,
+    sans-serif;
+  font-weight: 700;
+  font-size: clamp(2rem, 4vw, 3rem);
+  letter-spacing: 0.5px;
+}
+
+.hero-line {
+  width: min(65%, 820px);
+  height: 2px;
+  background: rgba(255, 255, 255, 0.65);
+  margin: 18px auto 16px;
+  border-radius: 999px;
+}
+
+.hero-subtitle {
+  margin: 0;
+  font-family: "Roboto Mono", ui-monospace, monospace;
+  font-size: 1.05rem;
+  opacity: 0.95;
+}
+
+/* ============== Layout ============== */
+.page {
+  width: min(1100px, calc(100% - 80px));
+  margin: 40px auto 0;
+}
+
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 28px 32px;
+  margin: 0 auto 28px;
+}
+
+.soft-title {
+  margin: 0 0 10px;
+  font-family:
+    "Poppins",
+    system-ui,
+    -apple-system,
+    Segoe UI,
+    Roboto,
+    Arial,
+    sans-serif;
+  font-weight: 600;
+  color: var(--title);
+  font-size: 1.7rem;
+}
+
+.card p {
+  margin: 0 0 12px;
+}
+
+.card p:last-child {
+  margin-bottom: 0;
+}
+
+.demo-surface {
+  background: var(--demo-bg);
+  border-radius: 6px;
+  padding: 18px;
+  margin-top: 14px;
+}
+
+/* ============== Boxes ============== */
+.container {
+  display: flex;
+  gap: 16px;
+}
+
+.box {
+  background: var(--box);
+  color: white;
+  border-radius: 4px;
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  width: 100%;
+}
+
+/* ============== flex-direction demo ============== */
+.direction-demo {
+  flex-direction: column-reverse;
+}
+
+.direction-demo .box {
+  min-height: 70px;
+}
+
+/* ============== flex-grow demo ============== */
+/* 1 | 2 bigger | 3 */
+.grow-demo .box:nth-child(1) {
+  flex-grow: 1;
+}
+.grow-demo .box:nth-child(2) {
+  flex-grow: 2;
+}
+.grow-demo .box:nth-child(3) {
+  flex-grow: 1;
+}
+
+/* ============== flex-shrink demo ============== */
+.shrink-demo {
+  width: 100%;
+}
+
+.shrink-demo .box {
+  flex-basis: 180px;
+  min-height: 80px;
+}
+
+.shrink-demo .box:nth-child(1) {
+  flex-shrink: 0;
+}
+.shrink-demo .box:nth-child(2) {
+  flex-shrink: 2;
+}
+.shrink-demo .box:nth-child(3) {
+  flex-shrink: 0;
+}
+
+/* ============== flex-basis demo ============== */
+/* 1 smaller, 2 medium, 3 larger*/
+.basis-demo .box:nth-child(1) {
+  flex-basis: 20%;
+}
+.basis-demo .box:nth-child(2) {
+  flex-basis: 30%;
+}
+.basis-demo .box:nth-child(3) {
+  flex-basis: 50%;
+}
+
+/* ============== align-self demo ============== */
+.align-self-demo {
+  height: 200px;
+  align-items: flex-start;
+}
+
+.align-self-demo .special {
+  align-self: flex-end;
+}
+
+/* ============== justify-content demo ============== */
+.justify-demo {
+  justify-content: space-between;
+}
+
+.justify-demo .box {
+  flex: 0 0 120px;
+  width: auto;
+}
+
+/* ============== align-items demo ============== */
+.items-demo {
+  height: 200px;
+  align-items: center;
+}
+
+/* ============== flex-wrap demo ============== */
+.wrap-demo {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.wrap-demo .box {
+  flex: 0 0 120px;
+  width: auto;
+  min-height: 70px;
+}
+
+/* ============== gap demo ============== */
+.gap-demo {
+  gap: 100px;
+}
+
+/* ============== Footer ============== */
+footer {
+  text-align: center;
+  background-color: var(--footer);
+  color: white;
+  padding: 15px 0;
+  margin-top: 40px;
+}
+
+#foot {
+  font-size: 0.9em;
+  margin: 0;
+}
+
+/* ============== Scroll Button ============== */
+#scroll-button {
+  text-decoration: none;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 1000;
+  position: fixed;
+  bottom: 8px;
+  right: 8px;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.4;
+  font-size: 2rem;
+  color: #6b4cc7;
+  user-select: none;
+}
+
+#scroll-button:hover {
+  opacity: 0.7;
+}
+
+#scroll-button .top-text {
+  font-size: 0.65rem;
+  font-family: "Poppins", system-ui, sans-serif;
+  font-weight: 700;
+  margin-top: -4px;
+}
+
+/* ============== Responsive ============== */
+@media (max-width: 900px) {
+  .page {
+    width: min(1100px, calc(100% - 32px));
+  }
+  .card {
+    padding: 22px 18px;
+  }
+}
